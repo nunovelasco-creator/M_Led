@@ -1,4 +1,5 @@
 name: Mirror upstream documentation
+# Generated README text is English-only; preserve original source attribution and archived upstream content.
 on:
   push:
     branches: [main]
