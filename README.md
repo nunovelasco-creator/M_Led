@@ -62,6 +62,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 ![Original ambient_config screenshot](https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/24afb6465027f4b4cb342251ae7ae306c8643086/docs/screens/ambient_config.png)
 
 [Full original documentation and instructions](docs/upstream/README.md) · [Original license](docs/upstream/LICENSE.original)
+[Latest original documentation — not necessarily integrated](docs/upstream/LATEST-ORIGINAL.md)
 
 <!-- M-UPSTREAM-DOCS:END -->
 
