@@ -1,5 +1,27 @@
 # M_LED
 
+<!-- M-DOCS:BEGIN -->
+## Estado atual / Current status
+
+> Secção gerada automaticamente a partir do código, releases e catálogo. Não implica validação física no MGU. As secções descritivas abaixo mantêm o histórico do projeto.
+
+- **Última alteração na main:** [6e923673](https://github.com/nunovelasco-creator/M_Led/commit/6e923673d45581df0648742e97cca61af5961cf3) — 2026-12-17
+- **Código e histórico:** [Commits](https://github.com/nunovelasco-creator/M_Led/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Led/releases) · [Testes / Actions](https://github.com/nunovelasco-creator/M_Led/actions)
+- **Base upstream registada:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
+
+### Publicações recentes / Recent releases
+
+Ainda não há releases versionadas publicadas neste repositório.
+- [Consultar versões efetivamente disponíveis na M_STORE](https://github.com/nunovelasco-creator/M_STORE#estado-atual--current-status)
+
+### Histórico recente / Recent changes
+
+- [6e923673](https://github.com/nunovelasco-creator/M_Led/commit/6e923673d45581df0648742e97cca61af5961cf3) · 2026-12-17 — docs: mirror original application documentation
+- [cc35bc46](https://github.com/nunovelasco-creator/M_Led/commit/cc35bc4682d045562542236ec88d4ac4a6908e59) · 2026-12-17 — Initialize M&#95;LED approved branding and pinned upstream qualification
+- [a4b8a147](https://github.com/nunovelasco-creator/M_Led/commit/a4b8a1475b41ea7e5093a499ab55d4dcfa54c693) · 2026-12-17 — Initial commit
+
+<!-- M-DOCS:END -->
+
 <!-- M-UPSTREAM-DOCS:BEGIN -->
 ## M_LED — adaptação do projeto original
 
