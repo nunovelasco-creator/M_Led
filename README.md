@@ -15,7 +15,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 > Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Latest change on main:** [3533a6d1](https://github.com/nunovelasco-creator/M_Led/commit/3533a6d191353fc1891e8d8ea9edbb16b0abee2e) — 2026-12-17
+- **Latest change on main:** [e0cbdb16](https://github.com/nunovelasco-creator/M_Led/commit/e0cbdb16c1ddc8ecace8540dcb807e5330d304b6) — 2026-12-17
 - **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_Led/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Led/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_Led/actions)
 - **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
@@ -33,6 +33,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 ### Recent changes
 
+- [e0cbdb16](https://github.com/nunovelasco-creator/M_Led/commit/e0cbdb16c1ddc8ecace8540dcb807e5330d304b6) · 2026-12-17 — docs: record English-only rule and recheck M&#95;LED documentation mirror
 - [3533a6d1](https://github.com/nunovelasco-creator/M_Led/commit/3533a6d191353fc1891e8d8ea9edbb16b0abee2e) · 2026-12-17 — docs: use English-only README content and templates
 - [3f1f8c5d](https://github.com/nunovelasco-creator/M_Led/commit/3f1f8c5dc802517adc1fd631d2c12f3060a46f6c) · 2026-12-17 — docs: use English-only README content and templates
 - [f623f407](https://github.com/nunovelasco-creator/M_Led/commit/f623f4073422bb24368cbc848595407e3f6fde16) · 2026-12-17 — docs: use English-only README content and templates
