@@ -15,7 +15,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 > Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Latest change on main:** [5950dc68](https://github.com/nunovelasco-creator/M_Led/commit/5950dc681f34b8cef1173ff36507739a9a562217) — 2026-12-17
+- **Latest change on main:** [397a304f](https://github.com/nunovelasco-creator/M_Led/commit/397a304f5a381d0071b8e9f270055337c98fc173) — 2026-12-18
 - **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_Led/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Led/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_Led/actions)
 - **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
@@ -35,6 +35,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 ### Recent changes
 
+- [397a304f](https://github.com/nunovelasco-creator/M_Led/commit/397a304f5a381d0071b8e9f270055337c98fc173) · 2026-12-18 — docs: mirror original application documentation
 - [5950dc68](https://github.com/nunovelasco-creator/M_Led/commit/5950dc681f34b8cef1173ff36507739a9a562217) · 2026-12-17 — docs: mirror original application documentation
 - [7340c759](https://github.com/nunovelasco-creator/M_Led/commit/7340c759bfa8554d55a9fea9d5d5b8f37c3a9346) · 2026-12-17 — Qualify approved HD icon as new immutable 2.8.19 package
 - [89aa018d](https://github.com/nunovelasco-creator/M_Led/commit/89aa018d4865d72e58bfee817f182f6a5d47632d) · 2026-12-17 — Integrate approved M&#95;STORE HD 352px launcher icon
@@ -42,7 +43,6 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 - [eba38408](https://github.com/nunovelasco-creator/M_Led/commit/eba38408f59ec71f5926c28ea8a2b22514e95da2) · 2026-12-17 — Apply approved premium launcher icon &#40;2.8.18&#41;
 - [7dc9f8c7](https://github.com/nunovelasco-creator/M_Led/commit/7dc9f8c7d3be3b0ee341ab47353356556bfa0aa2) · 2026-12-17 — docs: mirror original application documentation
 - [e0cbdb16](https://github.com/nunovelasco-creator/M_Led/commit/e0cbdb16c1ddc8ecace8540dcb807e5330d304b6) · 2026-12-17 — docs: record English-only rule and recheck M&#95;LED documentation mirror
-- [3533a6d1](https://github.com/nunovelasco-creator/M_Led/commit/3533a6d191353fc1891e8d8ea9edbb16b0abee2e) · 2026-12-17 — docs: use English-only README content and templates
 
 <!-- M-DOCS:END -->
 
