@@ -27,6 +27,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 ### Recent releases
 
+- [v2.8.19](https://github.com/nunovelasco-creator/M_Led/releases/tag/v2.8.19) — 2026-12-17
 - [v2.8.18](https://github.com/nunovelasco-creator/M_Led/releases/tag/v2.8.18) — 2026-12-17
 - [v2.8.17](https://github.com/nunovelasco-creator/M_Led/releases/tag/v2.8.17) — 2026-12-17
 - [Installation catalog](https://github.com/nunovelasco-creator/M_Led/releases/tag/catalog)
