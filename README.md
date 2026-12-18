@@ -1,13 +1,24 @@
 # M_LED
 
+<!-- M-PROJECT-UPDATE:BEGIN -->
+<img src="apps/ambient_config/icon.png" alt="M_LED launcher icon" width="144" />
+
+## Latest project update — 2026-12-18
+
+Ambient Config retains the original lighting functionality with the M_LED name and approved HD icon. Source 2.8.19 was qualified; central 2.8.20 uses native-size artwork. Future shared-runtime changes require review.
+
+[Approved HD icon master](https://github.com/nunovelasco-creator/M_STORE/blob/main/branding/hd-352/M_LED.png) · [Source history](https://github.com/nunovelasco-creator/M_Led/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Led/releases)
+<!-- M-PROJECT-UPDATE:END -->
+
+
 <!-- M-DISTRIBUTION:BEGIN -->
 ## M_STORE distribution
 
-**Status checked on 2026-12-17:** Independent source registered in M_STORE; no installable component or offer was present in the central catalog checked. Publication requires package qualification. Physical validation is pending.
+**Status checked on 2026-12-18:** **M_LED 2.8.20** is present in the central catalog (installation ID `ambient_config`). Available — physical validation pending. The central package version may differ from the source release; catalog inclusion does not itself establish physical validation.
 
 [Current catalog](https://github.com/nunovelasco-creator/M_STORE/blob/main/catalog.json) · [Sync status](https://github.com/nunovelasco-creator/M_STORE/blob/main/status.json) · [Integration policy](https://github.com/nunovelasco-creator/M_STORE/blob/main/UPSTREAM_POLICY.md)
 
-The live catalog takes precedence over this dated snapshot. Catalog inclusion does not establish physical MGU validation.
+The live catalog takes precedence over this dated snapshot.
 <!-- M-DISTRIBUTION:END -->
 
 <!-- M-DOCS:BEGIN -->
@@ -68,10 +79,8 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 <!-- M-UPSTREAM-DOCS:END -->
 
-![M_LED](apps/ambient_config/icon.png)
-
 Adaptation of Ambient Config for M_STORE (BMW MGU ID7). Original ambient lighting color and drive-mode profiles, with local changes limited to name, icon and version. Original technical ID `ambient_config` retained; do not install alongside the original. Exterior lighting features must only be used lawfully and safely, respecting original restrictions.
 
 Upstream: [idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps) · [baseline 2.8.16](https://github.com/cauliflowermossgrape/idrive7-apps/tree/24afb6465027f4b4cb342251ae7ae306c8643086/apps/ambient_config) · original MIT license.
 
-Candidate version 2.8.17; import and automated qualification pending. Do not distribute until the package and dependencies `idrive7-renderd >= 2.1.18` and `mgu-inputgate >= 1.1.0` are qualified. Physical MGU validation pending. [M_STORE](https://github.com/nunovelasco-creator/M_STORE).
+The original 2.8.17 candidate preceded the qualified releases; see the current distribution snapshot above. The package requires `idrive7-renderd >= 2.1.18` and `mgu-inputgate >= 1.1.0`. Physical MGU validation pending. [M_STORE](https://github.com/nunovelasco-creator/M_STORE).
